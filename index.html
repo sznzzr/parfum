@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Berkah Jaya Parfum</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">BJ</div>
+
+    <ul class="menu">
+      <li><a href="index.html" class="active">Beranda</a></li>
+      <li><a href="koleksi.html">Koleksi</a></li>
+      <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+
+    <div class="cart-wrap">
+      <button id="cart-btn" class="cart-btn">
+        🛒 <span id="cart-count" class="cart-count">0</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <h1>Berkah Jaya Parfum</h1>
+    <p>Temukan Aroma Khas yang Mewah & Tahan Lama</p>
+  </header>
+
+  <!-- INTRO -->
+  <section class="home-intro">
+    <h2>Selamat Datang</h2>
+    <p>Temukan koleksi parfum mewah dengan karakter mendalam dan elegan.</p>
+    <a href="koleksi.html" class="btn-prem">Lihat Koleksi</a>
+  </section>
+
+  <!-- PRODUK UNGGULAN -->
+  <section class="featured">
+    <h2 style="text-align:center;margin-top:40px;">Produk Unggulan</h2>
+
+    <div class="grid featured-grid">
+
+      <!-- CARD 1 -->
+      <div class="card">
+        <img src="img/parfum_22.jpeg" />
+        <h3>JPG Elixir</h3>
+        <p>Madu Manis, Lavender yang kaya</p>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="card">
+        <img src="img/parfum_30.jpeg" />
+        <h3>JPG Ultra Male</h3>
+        <p>Aroma maskulin segar & sensual</p>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="card">
+        <img src="img/parfum_9.jpeg" />
+        <h3>Bleu De Chanel</h3>
+        <p>Fresh woody aromatic</p>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Berkah Jaya Parfum
+  </footer>
+
+  <!-- SIDE CART -->
+  <aside id="side-cart" class="side-cart">
+    <div class="side-cart-header">
+      <h3>Keranjang Belanja</h3>
+      <button id="close-cart" class="btn-prem small">Tutup</button>
+    </div>
+
+    <div id="side-cart-items" class="side-cart-items"></div>
+
+    <div class="side-cart-footer">
+      <div class="cart-total">
+        <span>Total:</span>
+        <strong id="cart-total">Rp0</strong>
+      </div>
+
+      <div class="cart-actions">
+        <button id="clear-cart" class="btn-prem small">Kosongkan</button>
+        <button id="checkout-btn" class="btn-prem small">Checkout</button>
+      </div>
+    </div>
+  </aside>
+
+  <div id="side-cart-backdrop" class="backdrop"></div>
+
+  <!-- CART JS -->
+  <script src="cart.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontak</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <div class="logo">BJ</div>
+
+    <ul class="menu">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="koleksi.html">Koleksi</a></li>
+      <li><a href="kontak.html" class="active">Kontak</a></li>
+    </ul>
+
+    <div class="cart-wrap">
+      <button id="cart-btn" class="cart-btn">
+        🛒 <span id="cart-count" class="cart-count">0</span>
+      </button>
+    </div>
+  </nav>
+
+  <section class="contact-section">
+    <h2>Hubungi Kami</h2>
+
+    <p>Email: <strong><a href="mailto:zraakbar@gmail.com">zraakbar@gmail.com</a></strong></p>
+    <p>WhatsApp: <strong><a href="https://wa.me/6285717243595">+62 857-1724-3595</a></strong></p>
+    <p>Instagram: <strong><a href="https://instagram.com/bjparfum">@bjparfum</a></strong></p>
+  </section>
+
+  <footer>
+    © 2025 Berkah Jaya Parfum
+  </footer>
+
+
+  <!-- SIDE CART -->
+  <aside id="side-cart" class="side-cart">
+    <div class="side-cart-header">
+      <h3>Keranjang Belanja</h3>
+      <button id="close-cart" class="btn-prem small">Tutup</button>
+    </div>
+
+    <div id="side-cart-items" class="side-cart-items"></div>
+
+    <div class="side-cart-footer">
+      <div class="cart-total">
+        <span>Total:</span>
+        <strong id="cart-total">Rp0</strong>
+      </div>
+
+      <div class="cart-actions">
+        <button id="clear-cart" class="btn-prem small">Kosongkan</button>
+        <button id="checkout-btn" class="btn-prem small">Checkout</button>
+      </div>
+    </div>
+  </aside>
+
+  <div id="side-cart-backdrop" class="backdrop"></div>
+
+  <script src="cart.js"></script>
+</body>
+</html>
